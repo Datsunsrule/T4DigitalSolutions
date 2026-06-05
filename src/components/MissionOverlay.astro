@@ -1,0 +1,120 @@
+---
+---
+<div
+  id="mission-overlay"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="mission-title"
+  class="fixed inset-0 z-[900] flex items-center justify-center"
+  style="display: none !important;"
+>
+  <!-- Backdrop -->
+  <div
+    class="absolute inset-0"
+    style="
+      background-color: rgba(5,6,8,0.95);
+      background-image: url('/images/explorer-bg.webp');
+      background-size: cover;
+      background-position: center;
+      background-blend-mode: luminosity;
+      opacity: 0.95;
+    "
+    onclick="closeMission()"
+    aria-hidden="true"
+  ></div>
+
+  <!-- Panel -->
+  <div
+    class="relative z-10 max-w-2xl w-full mx-4"
+    style="
+      background: rgba(14,17,21,0.92);
+      border: 1px solid var(--color-panel-border);
+      padding: 3rem;
+    "
+    role="document"
+  >
+    <!-- Close button -->
+    <button
+      onclick="closeMission()"
+      class="absolute top-4 right-4 nav-btn"
+      aria-label="Close mission overlay"
+      style="font-size: 1rem; padding: 0.25rem 0.75rem;"
+    >✕ Close</button>
+
+    <!-- Shield logo -->
+    <div class="mb-8 flex items-center gap-4">
+      <img
+        src="/images/logo-full.png"
+        alt="T4 Digital Solutions"
+        style="max-width: 200px; width: 100%; object-fit: contain; filter: drop-shadow(0 0 12px var(--color-teal-glow));"
+      />
+      <div style="display:flex; flex-direction:column; justify-content:center;">
+        <p class="section-label" style="margin-bottom: 0.25rem;">Our Mission</p>
+        <h2
+          id="mission-title"
+          class="uppercase"
+          style="
+            font-family: var(--font-barlow-condensed);
+            font-weight: 800;
+            font-size: 2rem;
+            color: var(--color-white);
+            letter-spacing: -0.01em;
+          "
+        >Built From The Field</h2>
+      </div>
+    </div>
+
+    <div class="space-y-4" style="color: var(--color-white-dim); line-height: 1.8; font-size: 0.97rem;">
+      <p>
+        T4 Digital Solutions was founded by law enforcement and technology veterans who saw the
+        same problem from both sides: agencies doing critical work with tools that were outdated,
+        overpriced, or designed by people who had never been on a call.
+      </p>
+      <p>
+        "Ten-Four" is a radio acknowledgment — it means <em>understood, confirmed, message
+        received.</em> That's our operating principle. We listen first. We understand the
+        operational environment, the staffing constraints, the budget realities. Then we build.
+      </p>
+      <p>
+        We exist to close the gap between what public safety agencies need and what the technology
+        market has been willing to deliver at a price they can actually pay.
+      </p>
+    </div>
+
+    <div class="mt-8 pt-6" style="border-top: 1px solid var(--color-panel-border);">
+      <a href="#contact" class="btn-primary" onclick="closeMission()">
+        <span>Start a Conversation</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Expose globally so nav-btn onclick works
+  function openMission() {
+    const overlay = document.getElementById("mission-overlay");
+    if (!overlay) return;
+    overlay.style.display = "flex";
+    document.body.style.overflow = "hidden";
+
+    // Focus trap — move focus to close button
+    const closeBtn = overlay.querySelector<HTMLButtonElement>("button[aria-label='Close mission overlay']");
+    closeBtn?.focus();
+  }
+
+  function closeMission() {
+    const overlay = document.getElementById("mission-overlay");
+    if (!overlay) return;
+    overlay.style.display = "none";
+    document.body.style.overflow = "";
+  }
+
+  // Escape to close
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeMission();
+  });
+
+  // Make functions available globally
+  (window as any).openMission = openMission;
+  (window as any).closeMission = closeMission;
+</script>

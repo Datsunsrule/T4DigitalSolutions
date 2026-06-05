@@ -1,0 +1,83 @@
+---
+const services = [
+  {
+    icon: `<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="8" width="32" height="22" rx="1" stroke="#2E8A9E" stroke-width="1.5"/>
+      <line x1="4" y1="14" x2="36" y2="14" stroke="#2E8A9E" stroke-width="1.5"/>
+      <circle cx="8.5" cy="11" r="1.5" fill="#3AABBD"/>
+      <circle cx="13.5" cy="11" r="1.5" fill="#3AABBD"/>
+      <path d="M10 20h8M10 24h12" stroke="#3AABBD" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M14 30v4M8 34h24" stroke="#2E8A9E" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>`,
+    title: "Lightweight Technology Innovation",
+    description:
+      "Purpose-built tools that solve real public safety problems — no bloat, no enterprise overhead. We design from the field up, keeping solutions fast, maintainable, and agency-affordable.",
+  },
+  {
+    icon: `<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 4L6 10v10c0 8 6 14 14 16 8-2 14-8 14-16V10L20 4z" stroke="#2E8A9E" stroke-width="1.5"/>
+      <path d="M14 20l4 4 8-8" stroke="#3AABBD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>`,
+    title: "Custom Public Safety Applications",
+    description:
+      "From field interview capture to evidence workflows, we build custom applications tailored to your agency's SOPs — not someone else's. Every workflow mapped to how your people actually operate.",
+  },
+  {
+    icon: `<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="14" r="6" stroke="#2E8A9E" stroke-width="1.5"/>
+      <path d="M8 34c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="#2E8A9E" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M28 8l4-4M28 20l4 4" stroke="#3AABBD" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="32" cy="4" r="2" fill="#3AABBD"/>
+      <circle cx="32" cy="24" r="2" fill="#3AABBD"/>
+    </svg>`,
+    title: "Hiring Solutions",
+    description:
+      "We help agencies and public safety vendors find personnel who already speak the language. Technical recruiters with field backgrounds, not HR generalists guessing at job titles.",
+  },
+];
+---
+<section id="services" style="background: var(--color-black);" class="grid-texture">
+  <div class="max-w-6xl mx-auto px-6 py-24">
+    <div class="mb-14">
+      <p class="section-label mb-4">What We Build</p>
+      <h2
+        class="uppercase"
+        style="
+          font-family: var(--font-barlow-condensed);
+          font-weight: 800;
+          font-size: clamp(2rem, 4vw, 3rem);
+          letter-spacing: -0.01em;
+          color: var(--color-white);
+        "
+      >Our Services</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {services.map((svc, i) => (
+        <article
+          class="fade-up card-hover p-8"
+          style={`
+            background: var(--color-panel);
+            border: 1px solid var(--color-panel-border);
+            transition-delay: ${i * 120}ms;
+          `}
+        >
+          <div class="mb-6" set:html={svc.icon} />
+          <h3
+            class="mb-4 uppercase"
+            style="
+              font-family: var(--font-barlow-condensed);
+              font-weight: 700;
+              font-size: 1.2rem;
+              letter-spacing: 0.05em;
+              color: var(--color-white);
+            "
+          >{svc.title}</h3>
+          <p style="color: var(--color-white-dim); font-size: 0.95rem; line-height: 1.7;">
+            {svc.description}
+          </p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

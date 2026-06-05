@@ -1,0 +1,10 @@
+PLACEHOLDER - Replace this file with the actual Ford Police Interceptor (Explorer) photo.
+
+Requirements:
+- Format: JPEG (primary) or WebP
+- Recommended size: 1920x1080 or larger (hero background)
+- The image is faded heavily (opacity: 0.18) so it serves as texture, not a focal photo
+- A dark/moody angle works best — the CSS gradient fades left to right so the subject should be on the right side
+
+The filename must remain: explorer-bg.jpg
+Or update the src in: src/components/Hero.astro and src/components/MissionOverlay.astro

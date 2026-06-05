@@ -1,0 +1,10 @@
+<svg width="48" height="54" viewBox="0 0 48 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield body -->
+  <path d="M24 2L4 10V26C4 38.8 13.2 50 24 52C34.8 50 44 38.8 44 26V10L24 2Z" fill="#0E1115" stroke="#2E8A9E" stroke-width="1.5"/>
+  <!-- Inner shield highlight -->
+  <path d="M24 7L9 13.5V27C9 37.2 16.2 46.2 24 48C31.8 46.2 39 37.2 39 27V13.5L24 7Z" fill="none" stroke="#3AABBD" stroke-width="0.5" opacity="0.4"/>
+  <!-- T4 text -->
+  <text x="24" y="31" text-anchor="middle" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="14" fill="#F0F4F8" letter-spacing="-0.5">T4</text>
+  <!-- Top accent line -->
+  <line x1="12" y1="20" x2="36" y2="20" stroke="#2E8A9E" stroke-width="0.75" opacity="0.6"/>
+</svg>

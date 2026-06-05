@@ -1,0 +1,5 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" fill="#0A0C0F"/>
+  <path d="M16 2L3 7.5V17C3 24.7 9.2 31 16 32C22.8 31 29 24.7 29 17V7.5L16 2Z" fill="#0E1115" stroke="#2E8A9E" stroke-width="1.2"/>
+  <text x="16" y="21" text-anchor="middle" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="11" fill="#F0F4F8" letter-spacing="-0.5">T4</text>
+</svg>

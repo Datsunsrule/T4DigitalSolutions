@@ -1,0 +1,228 @@
+---
+---
+<section
+  id="contact"
+  class="relative overflow-hidden"
+  style="background: var(--color-near-black); border-top: 1px solid var(--color-panel-border);"
+>
+  <div class="max-w-6xl mx-auto px-6 py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+      <!-- Left: heading + email fallback -->
+      <div>
+        <p class="section-label mb-4">Get In Touch</p>
+        <h2
+          class="uppercase mb-6"
+          style="
+            font-family: var(--font-barlow-condensed);
+            font-weight: 800;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--color-white);
+            letter-spacing: -0.01em;
+          "
+        >Ready to Upgrade<br/>Your Agency?</h2>
+
+        <p class="mb-8" style="color: var(--color-white-dim); line-height: 1.8; max-width: 40ch;">
+          Whether you're evaluating a specific tool, building something from scratch, or just want
+          to talk through what's possible — we're here.
+        </p>
+
+        <!-- Corner bracket accent on the email -->
+        <div class="corner-brackets inline-block p-4" style="border: 1px solid var(--color-panel-border);">
+          <p class="section-label" style="font-size: 0.7rem; margin-bottom: 0.5rem;">Direct Email</p>
+          <a
+            href="mailto:info@t4digitalsolutions.com"
+            style="
+              font-family: var(--font-barlow-condensed);
+              font-weight: 700;
+              font-size: 1.1rem;
+              color: var(--color-teal-bright);
+              text-decoration: none;
+            "
+          >info@t4digitalsolutions.com</a>
+        </div>
+      </div>
+
+      <!-- Right: Contact form -->
+      <div>
+        <form
+          name="contact"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          class="space-y-4"
+          id="contact-form"
+        >
+          <input type="hidden" name="form-name" value="contact" />
+          <!-- Honeypot -->
+          <div style="display:none;" aria-hidden="true">
+            <label>Don't fill this out: <input name="bot-field" /></label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label
+                for="contact-name"
+                class="block mb-1"
+                style="
+                  font-family: var(--font-barlow-condensed);
+                  font-weight: 700;
+                  font-size: 0.75rem;
+                  letter-spacing: 0.12em;
+                  text-transform: uppercase;
+                  color: var(--color-white-dim);
+                "
+              >Name</label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                autocomplete="name"
+                class="form-input"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label
+                for="contact-agency"
+                class="block mb-1"
+                style="
+                  font-family: var(--font-barlow-condensed);
+                  font-weight: 700;
+                  font-size: 0.75rem;
+                  letter-spacing: 0.12em;
+                  text-transform: uppercase;
+                  color: var(--color-white-dim);
+                "
+              >Agency / Organization</label>
+              <input
+                id="contact-agency"
+                name="agency"
+                type="text"
+                autocomplete="organization"
+                class="form-input"
+                placeholder="Agency or company"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label
+              for="contact-email"
+              class="block mb-1"
+              style="
+                font-family: var(--font-barlow-condensed);
+                font-weight: 700;
+                font-size: 0.75rem;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: var(--color-white-dim);
+              "
+            >Email</label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              required
+              autocomplete="email"
+              class="form-input"
+              placeholder="your@email.com"
+            />
+          </div>
+
+          <div>
+            <label
+              for="contact-subject"
+              class="block mb-1"
+              style="
+                font-family: var(--font-barlow-condensed);
+                font-weight: 700;
+                font-size: 0.75rem;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: var(--color-white-dim);
+              "
+            >How can we help?</label>
+            <select
+              id="contact-subject"
+              name="subject"
+              class="form-input"
+              style="appearance: none; cursor: pointer;"
+            >
+              <option value="">Select a topic…</option>
+              <option value="technology">Lightweight Technology Innovation</option>
+              <option value="application">Custom Public Safety Application</option>
+              <option value="hiring">Hiring Solutions</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+
+          <div>
+            <label
+              for="contact-message"
+              class="block mb-1"
+              style="
+                font-family: var(--font-barlow-condensed);
+                font-weight: 700;
+                font-size: 0.75rem;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: var(--color-white-dim);
+              "
+            >Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              required
+              class="form-input"
+              style="resize: vertical; min-height: 120px;"
+              placeholder="Tell us about your agency, your current challenge, or what you're trying to build."
+            ></textarea>
+          </div>
+
+          <div class="pt-2">
+            <button type="submit" class="btn-primary w-full justify-center">
+              <span>Send Message</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Success / error state -->
+        <div id="form-success" class="hidden mt-6 p-4" style="border: 1px solid var(--color-teal); background: rgba(46,138,158,0.08);">
+          <p style="font-family: var(--font-barlow-condensed); font-weight: 700; color: var(--color-teal-bright); font-size: 1.1rem; letter-spacing: 0.05em;">
+            Message received — ten-four.
+          </p>
+          <p style="color: var(--color-white-dim); font-size: 0.9rem; margin-top: 0.5rem;">
+            We'll be in touch within one business day.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // On Netlify, successful form POST redirects by default.
+  // For a SPA-style success state without redirect, intercept and post via fetch.
+  const form = document.getElementById("contact-form") as HTMLFormElement | null;
+  const success = document.getElementById("form-success");
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    try {
+      await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(data as any).toString(),
+      });
+      form.style.display = "none";
+      success?.classList.remove("hidden");
+    } catch {
+      // Fallback: let normal form submission handle it
+      form.submit();
+    }
+  });
+</script>

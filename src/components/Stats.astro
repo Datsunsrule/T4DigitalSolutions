@@ -1,0 +1,47 @@
+---
+const stats = [
+  { value: "38+", label: "Years Law Enforcement Experience" },
+  { value: "25+", label: "Years Technical Build Experience" },
+  { value: "100%", label: "LE-Native Design" },
+];
+---
+<section
+  style="
+    background: var(--color-panel);
+    border-top: 1px solid var(--color-panel-border);
+    border-bottom: 1px solid var(--color-panel-border);
+  "
+>
+  <div class="max-w-6xl mx-auto px-6 py-12">
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-0 sm:divide-x"
+      style="--tw-divide-color: var(--color-panel-border);"
+    >
+      {stats.map((stat, i) => (
+        <div
+          class="fade-up flex flex-col items-center text-center sm:px-8"
+          style={`transition-delay: ${i * 100}ms`}
+        >
+          <span
+            style="
+              font-family: var(--font-barlow-condensed);
+              font-weight: 800;
+              font-size: clamp(2.5rem, 5vw, 3.5rem);
+              color: var(--color-teal-bright);
+              line-height: 1;
+              text-shadow: 0 0 20px var(--color-teal-glow);
+            "
+          >{stat.value}</span>
+          <span
+            class="mt-2 uppercase tracking-widest text-xs"
+            style="
+              font-family: var(--font-barlow-condensed);
+              font-weight: 700;
+              color: var(--color-white-dim);
+              letter-spacing: 0.15em;
+            "
+          >{stat.label}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

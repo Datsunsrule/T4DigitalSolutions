@@ -1,0 +1,45 @@
+---
+---
+<header
+  id="nav"
+  class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-3"
+  style="
+    background: rgba(10,12,15,0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-panel-border);
+  "
+>
+  <!-- Logo -->
+  <a href="/" class="flex items-center gap-3 no-underline" aria-label="T4 Digital Solutions home">
+    <img
+      src="/images/shield-logo-transparent.png"
+      alt="T4 Digital Solutions shield"
+      width="56"
+      height="56"
+      class="block"
+      style="object-fit: contain;"
+    />
+    <span
+      class="hidden sm:block"
+      style="
+        font-family: var(--font-barlow-condensed);
+        font-weight: 700;
+        font-size: 18px;
+        letter-spacing: 0.08em;
+        color: var(--color-white);
+      "
+    ><span style="color: var(--color-teal);">T4</span> Digital Solutions</span>
+  </a>
+
+  <!-- Nav buttons -->
+  <nav class="flex items-center gap-2" aria-label="Primary navigation">
+    <a href="#services" class="nav-btn">Services</a>
+    <button
+      class="nav-btn"
+      onclick="openMission()"
+      aria-haspopup="dialog"
+    >Mission</button>
+    <a href="#contact" class="nav-btn" style="color: var(--color-teal-bright); border-color: var(--color-teal);">Contact</a>
+  </nav>
+</header>

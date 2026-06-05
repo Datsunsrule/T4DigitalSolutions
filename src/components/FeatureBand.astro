@@ -1,0 +1,89 @@
+---
+const bullets = [
+  { label: "Operator-Designed", text: "Built by people with decades of field experience — not consultants." },
+  { label: "Agency-Scale Pricing", text: "No enterprise licensing, no per-seat gotchas. Affordable for departments of any size." },
+  { label: "Zero Bloat", text: "Lightweight stacks that run on constrained hardware and low-bandwidth networks." },
+  { label: "Rapid Deployment", text: "From scoping to live system in weeks, not quarters. We know your operational tempo." },
+  { label: "Field-First Support", text: "Support from people who understand shift work, dispatch, and the real cost of downtime." },
+];
+---
+<section
+  id="difference"
+  class="relative overflow-hidden"
+  style="background: linear-gradient(135deg, var(--color-near-black) 0%, var(--color-panel) 100%); border-top: 1px solid var(--color-panel-border); border-bottom: 1px solid var(--color-panel-border);"
+>
+  <!-- Ghosted T4 watermark -->
+  <div
+    class="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none select-none"
+    aria-hidden="true"
+    style="
+      font-family: var(--font-barlow-condensed);
+      font-weight: 800;
+      font-size: clamp(12rem, 25vw, 22rem);
+      letter-spacing: -0.05em;
+      color: rgba(46,138,158,0.06);
+      line-height: 1;
+      user-select: none;
+      right: -2rem;
+    "
+  >T4</div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-6 py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <!-- Heading -->
+      <div>
+        <p class="section-label mb-4">Why T4</p>
+        <h2
+          class="uppercase mb-6"
+          style="
+            font-family: var(--font-barlow-condensed);
+            font-weight: 800;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--color-white);
+            letter-spacing: -0.01em;
+          "
+        >The T4 Difference</h2>
+        <p style="color: var(--color-white-dim); line-height: 1.8; max-width: 42ch;">
+          Technology built by people who carried the radio, ran the call, and then spent decades
+          building systems for the teams they left behind. That experience isn't a talking point —
+          it's in every architecture decision we make.
+        </p>
+      </div>
+
+      <!-- Bullet list -->
+      <ul class="space-y-6 list-none p-0">
+        {bullets.map((b, i) => (
+          <li
+            class="fade-up flex gap-4"
+            style={`transition-delay: ${i * 80}ms`}
+          >
+            <div
+              class="flex-shrink-0 mt-1"
+              style="
+                width: 8px;
+                height: 8px;
+                background: var(--color-teal);
+                clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+                margin-top: 0.35rem;
+              "
+              aria-hidden="true"
+            ></div>
+            <div>
+              <span
+                class="block uppercase mb-1"
+                style="
+                  font-family: var(--font-barlow-condensed);
+                  font-weight: 700;
+                  font-size: 0.9rem;
+                  letter-spacing: 0.1em;
+                  color: var(--color-teal-bright);
+                "
+              >{b.label}</span>
+              <span style="color: var(--color-white-dim); font-size: 0.95rem;">{b.text}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>

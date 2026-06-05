@@ -1,0 +1,41 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Nav from "../components/Nav.astro";
+import Hero from "../components/Hero.astro";
+import Stats from "../components/Stats.astro";
+import Services from "../components/Services.astro";
+import FeatureBand from "../components/FeatureBand.astro";
+import MissionOverlay from "../components/MissionOverlay.astro";
+import ContactCTA from "../components/ContactCTA.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout>
+  <Nav />
+  <main>
+    <Hero />
+    <Stats />
+    <Services />
+    <FeatureBand />
+    <ContactCTA />
+  </main>
+  <Footer />
+  <MissionOverlay />
+</Layout>
+
+<script>
+  // IntersectionObserver for .fade-up elements
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15 }
+  );
+
+  document.querySelectorAll(".fade-up").forEach((el) => observer.observe(el));
+</script>
